@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Header : degrade + cercles translucides pour la profondeur -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="315" android:startColor="#1553B8" android:endColor="#4D9BFF" />
+            <corners android:bottomLeftRadius="36dp" android:bottomRightRadius="36dp" />
+        </shape>
+    </item>
+    <item
+        android:width="230dp"
+        android:height="230dp"
+        android:gravity="top|end"
+        android:right="-80dp"
+        android:top="-100dp">
+        <shape android:shape="oval">
+            <solid android:color="#1AFFFFFF" />
+        </shape>
+    </item>
+    <item
+        android:width="150dp"
+        android:height="150dp"
+        android:gravity="top|start"
+        android:left="-70dp"
+        android:top="90dp">
+        <shape android:shape="oval">
+            <solid android:color="#12FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

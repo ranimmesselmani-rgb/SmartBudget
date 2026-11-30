@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.SmartBudget" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#1E6FE8</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#DCE9FF</item>
+        <item name="colorOnPrimaryContainer">#1553B8</item>
+        <item name="colorSecondary">#1E6FE8</item>
+        <item name="colorSecondaryContainer">#DCE9FF</item>
+        <item name="colorOnSecondaryContainer">#1553B8</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="android:windowBackground">#EAF3FF</item>
+        <item name="android:statusBarColor">#1553B8</item>
+    </style>
+
+</resources>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">SmartBudget</string>
+    <string name="hello">Bonjour ! 👋</string>
+    <string name="slogan">Gérez mieux, vivez mieux.</string>
+    <string name="current_balance">Solde actuel</string>
+    <string name="income">Revenus</string>
+    <string name="expenses">Dépenses</string>
+    <string name="month_summary">Résumé du mois</string>
+    <string name="main_categories">Catégories principales</string>
+    <string name="see_more">Voir +</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_stats">Statistiques</string>
+    <string name="nav_profile">Profil</string>
+</resources>
